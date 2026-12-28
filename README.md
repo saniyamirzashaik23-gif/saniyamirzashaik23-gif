@@ -78,3 +78,6 @@ Here are some ideas to get you started:
 <p align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="My GitHub Profile Banner"/>
+</p>
