@@ -81,3 +81,17 @@ Here are some ideas to get you started:
 <p align="center">
   <img src="./WhatsApp Image 2026-12-28 at 14.41.24.jpeg" width="100%" alt="GitHub Profile Banner">
 </p>
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/saniyamirza-shaik-0a2750371">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:saniyamirzashaik23@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
+
+<p align="center">
+  💜 Let's learn, build and grow together!
+</p>
