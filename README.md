@@ -120,3 +120,8 @@ A task management application with LocalStorage.
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=saniyamirzashaik23-gif&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 </p>
+## ✨ My Coding Journey
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=9B59B6&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Python+%7C+Machine+Learning;Learning+and+Building+Every+Day;Future+AI+Engineer" />
+</p>
