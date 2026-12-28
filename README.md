@@ -65,9 +65,6 @@ Here are some ideas to get you started:
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saniyamirzashaik23-gif&show_icons=true&theme=radical" height="180"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saniyamirzashaik23-gif&layout=compact&theme=radical" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=saniyamirzashaik23-gif&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saniyamirzashaik23-gif&layout=compact&theme=tokyonight" width="48%" />
 </p>
