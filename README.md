@@ -115,3 +115,8 @@ A task management application with LocalStorage.
 <p align="center">
   ⭐ Thanks for visiting my GitHub profile! ⭐
 </p>
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=saniyamirzashaik23-gif&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+</p>
