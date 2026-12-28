@@ -13,4 +13,42 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--><h1 align="center">Hi 👋, I'm Saniya Mirza</h1>
+
+<h3 align="center">B.Tech Student | Aspiring Data Scientist</h3>
+
+<p align="center">
+  Passionate about Python, Data Science, Machine Learning and Web Development.
+</p>
+
+---
+
+## 🌟 About Me
+- 🎓 Currently pursuing B.Tech
+- 💻 Interested in Data Science and AI/ML
+- 🌱 Learning Python, Machine Learning and Web Development
+- 🚀 Building real-world projects
+- 🎯 Aspiring Data Scientist
+
+## 🛠️ Skills
+- Python
+- Data Science
+- Machine Learning
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Excel
+- Canva
+
+## 📂 My Projects
+- 🥩 Meat Freshness Detection
+- 🚚 Supply Chain Anomaly Detection
+- 🌐 Personal Portfolio
+- ✅ Interactive To-Do List
+
+## 📫 Connect With Me
+- LinkedIn: https://linkedin.com/in/saniyamirza-shaik-0a2750371
+
+---
+<h3 align="center">Thank you for visiting my profile! ❤️</h3>
