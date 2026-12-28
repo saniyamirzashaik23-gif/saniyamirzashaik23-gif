@@ -125,3 +125,8 @@ A task management application with LocalStorage.
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=9B59B6&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Python+%7C+Machine+Learning;Learning+and+Building+Every+Day;Future+AI+Engineer" />
 </p>
+## 📅 My GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saniyamirzashaik23-gif&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+</p>
