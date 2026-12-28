@@ -79,5 +79,5 @@ Here are some ideas to get you started:
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
 <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="GitHub Profile Banner">
+  <img src="./WhatsApp Image 2026-12-28 at 14.41.24.jpeg" width="100%" alt="GitHub Profile Banner">
 </p>
