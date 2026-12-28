@@ -95,3 +95,23 @@ Here are some ideas to get you started:
 <p align="center">
   💜 Let's learn, build and grow together!
 </p>
+## 🚀 My Featured Projects
+
+### 🥩 1. Meat Freshness Detection
+Machine Learning project to assess meat freshness using image-based quality indicators.
+
+[View Project](https://github.com/saniyamirzashaik23-gif/Meat-freshness)
+
+### 🚚 2. Supply Chain Anomaly Detection
+Real-time supply chain anomaly scoring and ledger transparency status tracking.
+
+### 🌐 3. Personal Portfolio
+A personal portfolio showcasing my skills and projects.
+
+### ✅ 4. Interactive To-Do List
+A task management application with LocalStorage.
+
+---
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile! ⭐
+</p>
