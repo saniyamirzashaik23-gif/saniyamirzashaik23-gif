@@ -130,3 +130,16 @@ A task management application with LocalStorage.
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=saniyamirzashaik23-gif&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
 </p>
+<h2 align="center">🌸 Keep Learning, Keep Growing!</h2>
+
+<p align="center">
+  💻 Code | 📚 Learn | 🚀 Build | 🌟 Achieve
+</p>
+
+<p align="center">
+  Thank you for visiting my GitHub profile!
+</p>
+
+<p align="center">
+  Made with ❤️ by Saniya Mirza
+</p>
