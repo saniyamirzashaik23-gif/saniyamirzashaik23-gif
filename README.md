@@ -68,3 +68,8 @@ Here are some ideas to get you started:
   <img src="https://github-readme-stats.vercel.app/api?username=saniyamirzashaik23-gif&show_icons=true&theme=tokyonight" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saniyamirzashaik23-gif&layout=compact&theme=tokyonight" width="48%" />
 </p>
+## 🐍 My GitHub Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+</p>
